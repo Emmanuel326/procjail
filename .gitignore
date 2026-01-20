@@ -1,0 +1,15 @@
+# Go
+/bin/
+/pkg/
+*.exe
+*.test
+*.out
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
+
+# OS
+Thumbs.db
+
