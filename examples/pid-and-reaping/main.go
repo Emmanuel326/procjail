@@ -23,4 +23,3 @@ func main() {
 
 	fmt.Println("Exiting PID 1")
 }
-
